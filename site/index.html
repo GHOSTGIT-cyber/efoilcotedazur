@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===================== SEO (fait main, sans Yoast) ===================== -->
+  <title>Location eFoil Mandelieu — Côte d'Azur | eFoil Côte d'Azur</title>
+  <meta name="description" content="Location & initiation eFoil à Mandelieu-la-Napoule. Débutants bienvenus, moniteur dédié, matériel Lift. Noté 5,0 ★ (232 avis Google). Session 1h dès 150 €.">
+  <link rel="canonical" href="https://efoilcotedazur.fr/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#F4631F">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="eFoil Côte d'Azur">
+  <meta property="og:title" content="Location eFoil Mandelieu — Côte d'Azur">
+  <meta property="og:description" content="Volez au-dessus de la Méditerranée. Initiation eFoil encadrée à Mandelieu. 5,0 ★ · 232 avis Google. Session 1h dès 150 €.">
+  <meta property="og:url" content="https://efoilcotedazur.fr/">
+  <!-- OG image : média réel du site actuel (1800x1200) -->
+  <meta property="og:image" content="https://efoilcotedazur.fr/wp-content/uploads/2025/02/0148_LiftLaunch_WhiteBlue_NickMike_011425-1800x1200.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Location eFoil Mandelieu — Côte d'Azur">
+  <meta name="twitter:description" content="Initiation eFoil encadrée à Mandelieu. 5,0 ★ · 232 avis Google.">
+  <meta name="twitter:image" content="https://efoilcotedazur.fr/wp-content/uploads/2025/02/0148_LiftLaunch_WhiteBlue_NickMike_011425-1800x1200.webp">
+
+  <!-- ===================== PERF : preconnect + preload LCP ===================== -->
+  <!-- Police auto-hébergée : preload du poids le plus visible (titres) -->
+  <link rel="preload" href="assets/fonts/inter-700.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Image LCP = poster de la vidéo héro (peint immédiatement, la vidéo charge après) -->
+  <link rel="preload" as="image" href="assets/img/hero-cannes.webp" fetchpriority="high">
+  <!-- La vidéo héro est servie depuis les médias actuels d'efoilcotedazur.fr -->
+  <link rel="preconnect" href="https://efoilcotedazur.fr">
+
+  <!-- ===================== CSS CRITIQUE INLINE (above-the-fold) ===================== -->
+  <style>
+    /* Sous-ensemble critique de efca.css — le reste est chargé en async ci-dessous */
+    :root{
+      --efca-color-primary:#F4631F;--efca-color-primary-hover:#DB5413;--efca-color-primary-border:#C44A0F;
+      --efca-color-accent:#00A7C7;--efca-color-accent-deep:#0E7C8B;
+      --efca-color-secondary:#C7EAEF;--efca-color-secondary-hover:#D5F0F4;--efca-color-mint-100:#DCF2F5;
+      --efca-color-cream:#FCF8F3;--efca-color-bg:#F9F9F9;--efca-color-white:#FFFFFF;--efca-color-ink:#0F2830;
+      --efca-color-text:#222;--efca-color-on-primary:#FFFFFF;--efca-color-on-dark:#FFFFFF;--efca-color-star:#F4631F;
+      --efca-overlay-hero:rgba(15,40,48,.42);--efca-overlay-hero-grad:linear-gradient(180deg,rgba(15,40,48,.15),rgba(15,40,48,.55));
+      --efca-font-base:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+      --efca-fw-semibold:600;--efca-fw-bold:700;--efca-fw-black:900;
+      --efca-fs-display:clamp(2.25rem,1.5rem + 3.3vw,4rem);--efca-fs-lead:clamp(1.0625rem,1rem + .4vw,1.25rem);
+      --efca-fs-body:1rem;--efca-fs-small:.875rem;--efca-lh-tight:1.1;--efca-lh-snug:1.3;--efca-lh-base:1.6;
+      --efca-ls-display:-.02em;--efca-space-2xs:.5rem;--efca-space-sm:1rem;--efca-space-md:1.5rem;--efca-space-lg:2rem;
+      --efca-space-3xl:4rem;--efca-space-4xl:6.5rem;--efca-space-5xl:7.5rem;--efca-space-6xl:10rem;--efca-container-px:1.25rem;--efca-container-max:1200px;
+      --efca-radius-pill:999px;--efca-radius-xs:.4rem;--efca-shadow-glow:0 4px 12px rgba(244,99,31,.42);
+      --efca-shadow-header:0 1px 6px rgba(0,0,0,.08);--efca-transition:.25s ease;--efca-z-sticky:900;--efca-z-header:1000;
+    }
+    *,*::before,*::after{box-sizing:border-box}*{margin:0}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{font-family:var(--efca-font-base);font-size:var(--efca-fs-body);line-height:var(--efca-lh-base);color:var(--efca-color-text);background:var(--efca-color-bg);-webkit-font-smoothing:antialiased}
+    img,picture,svg,video{display:block;max-width:100%;height:auto}a{color:inherit}
+    h1{font-family:var(--efca-font-base);line-height:var(--efca-lh-tight);letter-spacing:var(--efca-ls-display);color:var(--efca-color-ink)}
+    :where(a,button,summary):focus-visible{outline:3px solid var(--efca-color-primary);outline-offset:2px;border-radius:var(--efca-radius-xs)}
+    .efca-skip-link{position:absolute;left:-9999px;top:0;background:var(--efca-color-ink);color:#fff;padding:.5rem 1rem;z-index:1100}
+    .efca-skip-link:focus{left:.5rem;top:.5rem}
+    .efca-container{width:100%;max-width:var(--efca-container-max);margin-inline:auto;padding-inline:var(--efca-container-px)}
+    .efca-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--efca-space-2xs);font-weight:var(--efca-fw-bold);font-size:var(--efca-fs-body);line-height:1;padding:.9rem 1.6rem;border-radius:var(--efca-radius-pill);border:2px solid transparent;cursor:pointer;text-decoration:none;transition:background-color var(--efca-transition),transform var(--efca-transition)}
+    .efca-btn:hover{transform:translateY(-1px)}.efca-btn--lg{padding:1.05rem 2rem;font-size:var(--efca-fs-lead)}.efca-btn--block{width:100%}
+    .efca-btn--primary{background:var(--efca-color-primary);color:var(--efca-color-on-primary);border-color:var(--efca-color-primary);box-shadow:var(--efca-shadow-glow)}
+    .efca-btn--primary:hover{background:var(--efca-color-primary-hover);border-color:var(--efca-color-primary-border)}
+    .efca-btn--ghost{background:transparent;color:#fff;border-color:#fff}
+    .efca-header{position:sticky;top:0;z-index:var(--efca-z-header);background:rgba(255,255,255,.92);backdrop-filter:saturate(140%) blur(6px);box-shadow:var(--efca-shadow-header)}
+    .efca-header__inner{display:flex;align-items:center;justify-content:space-between;gap:var(--efca-space-sm);padding-block:var(--efca-space-2xs)}
+    .efca-logo{display:inline-flex;align-items:baseline;gap:.02em;font-weight:var(--efca-fw-black);font-size:1.4rem;letter-spacing:-.03em;line-height:1;text-decoration:none;color:var(--efca-color-ink)}
+    .efca-logo__e{color:var(--efca-color-accent)}.efca-logo__foil{color:var(--efca-color-primary)}
+    .efca-logo__sub{font-size:.44em;font-weight:var(--efca-fw-bold);letter-spacing:.1em;text-transform:uppercase;color:var(--efca-color-accent);align-self:flex-end;margin-left:.2em;padding-bottom:.15em}
+    .efca-cobrand{background:var(--efca-color-bg);padding:1.5rem 1rem;text-align:center}
+    .efca-themer{display:flex;gap:.5rem;align-items:center;justify-content:center;flex-wrap:wrap;background:var(--efca-color-ink);color:#fff;padding:.55rem 1rem;font-size:.85rem}
+    .efca-themer__label{font-weight:700;text-transform:uppercase;letter-spacing:.08em;opacity:.92}
+    .efca-themer__btn{display:inline-block;border:2px solid rgba(255,255,255,.35);border-radius:999px;padding:.35rem 1.1rem;font-weight:700;font-size:.8rem;color:#fff;text-decoration:none}
+    .efca-themer__btn.is-active{background:var(--efca-color-primary);border-color:var(--efca-color-primary);color:var(--efca-color-on-primary)}
+    .efca-header__cta{display:none}@media(min-width:992px){.efca-header__cta{display:inline-flex}}
+    .efca-hero{position:relative;isolation:isolate;min-height:92vh;display:flex;align-items:flex-end;padding-block:var(--efca-space-6xl) var(--efca-space-3xl);color:#fff;background-color:var(--efca-color-ink)}
+    .efca-hero__media{position:absolute;inset:0;z-index:-2;overflow:hidden}
+    .efca-hero__media img,.efca-hero__media video{width:100%;height:100%;object-fit:cover}
+    .efca-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(15,40,48,.88) 0%,rgba(15,40,48,.50) 40%,rgba(15,40,48,.10) 75%,rgba(15,40,48,0) 100%)}
+    .efca-hero__inner{max-width:38rem;margin-inline:0;animation:heroSlideUp .85s cubic-bezier(.22,1,.36,1) both;animation-delay:.15s}
+    @keyframes heroSlideUp{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:translateY(0)}}
+    @media(prefers-reduced-motion:reduce){.efca-hero__inner{animation:none}}
+    .efca-hero h1{color:#fff;font-size:var(--efca-fs-display);font-weight:var(--efca-fw-bold);margin-bottom:var(--efca-space-sm)}
+    .efca-lead{font-size:var(--efca-fs-lead);line-height:var(--efca-lh-snug)}
+    .efca-hero .efca-lead{margin-bottom:var(--efca-space-lg);opacity:.95}
+    .efca-hero__actions{display:flex;flex-wrap:wrap;gap:var(--efca-space-sm);align-items:center;margin-bottom:var(--efca-space-lg)}
+    .efca-rating-bar{display:inline-flex;align-items:center;gap:var(--efca-space-2xs);font-weight:var(--efca-fw-semibold)}
+    .efca-rating-bar .efca-stars{color:var(--efca-color-star);letter-spacing:.05em;font-size:1.1em}
+    .efca-hero .efca-stars{color:var(--efca-color-primary)}
+    .efca-label{display:inline-block;font-size:var(--efca-fs-small);text-transform:uppercase;letter-spacing:.08em;font-weight:var(--efca-fw-semibold);color:var(--efca-color-accent-deep);margin-bottom:var(--efca-space-2xs)}
+    .efca-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:var(--efca-z-sticky);display:flex;gap:var(--efca-space-2xs);padding:var(--efca-space-2xs) var(--efca-space-sm);padding-bottom:calc(var(--efca-space-2xs) + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 12px rgba(0,0,0,.12)}
+    .efca-sticky-cta .efca-btn{flex:1}@media(min-width:992px){.efca-sticky-cta{display:none}}
+    @media(max-width:991.98px){body{padding-bottom:76px}}
+  </style>
+
+  <!-- Reste du CSS chargé sans bloquer le rendu -->
+  <link rel="preload" href="assets/css/efca.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="assets/css/efca.css"></noscript>
+
+  <!-- ===================== JSON-LD : LocalBusiness + AggregateRating ===================== -->
+  <!--
+    NOTE SEO : les étoiles "auto-déclarées" via AggregateRating sur un LocalBusiness
+    sont fréquemment NON affichées en rich snippet par Google (et peuvent être ignorées).
+    On les déclare pour la cohérence des données, mais la priorité est la CONVERSION
+    on-page. Les vraies étoiles proviennent de la fiche Google Business (Local Pack).
+    À confirmer : géocoordonnées (geo) et horaires réels.
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "name": "eFoil Côte d'Azur",
+    "description": "Location et initiation au foil électrique (matériel Lift) à Mandelieu-la-Napoule, au départ de la Plage des Dauphins, face à la baie de Cannes. Activité 100 % électrique et silencieuse, accessible aux débutants et encadrée par un moniteur.",
+    "url": "https://efoilcotedazur.fr/",
+    "image": "https://efoilcotedazur.fr/assets/img/og-cover.jpg",
+    "telephone": "+33635305067",
+    "priceRange": "€€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Plage des Dauphins, Bd du Midi Louise Moreau",
+      "postalCode": "06150",
+      "addressLocality": "Mandelieu-la-Napoule",
+      "addressCountry": "FR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "43.5260",
+      "longitude": "6.9380"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "08:00",
+      "closes": "20:00"
+    }],
+    "sameAs": [
+      "https://maps.app.goo.gl/SmZHJVCmXBzgBV7b9",
+      "{{LIEN_INSTAGRAM}}",
+      "{{LIEN_FACEBOOK}}"
+    ],
+    "areaServed": ["Mandelieu-la-Napoule", "Cannes", "Golfe de La Napoule", "Côte d'Azur"],
+    "makesOffer": {
+      "@type": "Offer",
+      "name": "Session découverte eFoil (1 h)",
+      "price": "150",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "232",
+      "bestRating": "5",
+      "worstRating": "1"
+    }
+  }
+  </script>
+
+  <!-- JSON-LD : FAQPage (synchronisé avec la section FAQ) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"Faut-il un niveau ou de l'expérience ?","acceptedAnswer":{"@type":"Answer","text":"Non. L'eFoil est accessible aux débutants : la majorité de nos riders se tiennent debout dès la première session, accompagnés par un moniteur dédié."}},
+      {"@type":"Question","name":"Y a-t-il un âge minimum ?","acceptedAnswer":{"@type":"Answer","text":"Âge minimum à confirmer selon notre politique et l'assurance. Contactez-nous au 06 35 30 50 67."}},
+      {"@type":"Question","name":"Que se passe-t-il en cas de mauvaise météo ?","acceptedAnswer":{"@type":"Answer","text":"En cas de conditions défavorables, la session est reportée à une date ultérieure. Détails à confirmer."}},
+      {"@type":"Question","name":"Quelles sont les conditions d'annulation ?","acceptedAnswer":{"@type":"Answer","text":"Conditions d'annulation à confirmer. Indiquez ici le délai et les modalités de remboursement/report."}},
+      {"@type":"Question","name":"Combien coûte une session d'eFoil à Mandelieu ?","acceptedAnswer":{"@type":"Answer","text":"La session découverte d'environ 1 heure démarre à 150 €. Le matériel Lift, la combinaison, le moniteur dédié et l'assurance sont inclus."}},
+      {"@type":"Question","name":"Que comprend la session ?","acceptedAnswer":{"@type":"Answer","text":"La session inclut le briefing, le matériel Lift, la combinaison, un moniteur dédié et l'assurance."}},
+      {"@type":"Question","name":"Où se déroule l'activité ?","acceptedAnswer":{"@type":"Answer","text":"Au départ de la Plage des Dauphins, Bd du Midi Louise Moreau, à Mandelieu-la-Napoule (06150), face à la baie de Cannes."}},
+      {"@type":"Question","name":"L'eFoil est-il bruyant ou polluant ?","acceptedAnswer":{"@type":"Answer","text":"Non : l'eFoil Lift est 100 % électrique et totalement silencieux, sans vague ni émission — un loisir nautique à très faible impact."}}
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="efca-skip-link" href="#main">Aller au contenu</a>
+
+  <!-- 2 VERSIONS = 2 fichiers distincts. Bandeau de liens (sans JS), retirable en prod. -->
+  <div class="efca-themer" role="group" aria-label="Versions de couleur du site">
+    <span class="efca-themer__label">2 versions :</span>
+    <a class="efca-themer__btn is-active" href="index.html">Orange</a>
+    <a class="efca-themer__btn" href="index-bleu.html">Bleu</a>
+  </div>
+
+  <!-- ============================ HEADER ============================ -->
+  <header class="efca-header">
+    <div class="efca-container efca-header__inner">
+      <a class="efca-logo" href="#main" aria-label="eFoil Côte d'Azur">
+        <img src="assets/img/logo.webp" alt="eFoil Côte d'Azur" width="140" height="80" style="height:72px;width:auto;display:block">
+      </a>
+      <nav class="efca-nav" aria-label="Gamme Lift">
+        <a href="https://liftfoils.fr/efoil-lift5" target="_blank" rel="noopener">Lift 5</a>
+        <a href="https://liftfoils.fr/efoil-liftx" target="_blank" rel="noopener">Lift X</a>
+        <a href="https://liftfoils.fr/boutique/" target="_blank" rel="noopener">Surf · Kite · Wing</a>
+      </nav>
+      <!-- CTA Réserver -> page tunnel reservation.html -->
+      <a class="efca-btn efca-btn--primary efca-header__cta" href="reservation.html" data-efca-cta="header">Réserver</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== 1. HERO ===================== -->
+    <section class="efca-hero" aria-label="Présentation">
+      <div class="efca-hero__media">
+        <!-- Vidéo héro = média RÉEL d'efoilcotedazur.fr. Le poster (WebP local 1800x1200)
+             est l'élément LCP (peint tout de suite) ; preload="metadata" évite de
+             télécharger les 29 Mo de vidéo avant le 1er rendu.
+             PERF : recompresser le .mp4 (~3-5 Mo) + fournir un .webm — cf. README. -->
+        <video class="efca-hero__video" autoplay muted loop playsinline
+               poster="assets/img/hero-0611-poster.webp" preload="metadata"
+               width="1920" height="1080"
+               aria-label="Rider en eFoil Lift au-dessus de l'eau, baie de Cannes / Mandelieu">
+          <source src="assets/video/hero.mp4" type="video/mp4">
+          <source src="https://efoilcotedazur.fr/wp-content/uploads/2021/03/foil-electrique-LIFT.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="efca-container efca-hero__inner">
+        <img src="assets/img/logo.webp" alt="eFoil Côte d'Azur" width="220" height="126" style="height:clamp(84px,11vw,150px);width:auto;display:block;margin-bottom:1.25rem;filter:brightness(0) invert(1)">
+        <h1>Volez au-dessus de la Méditerranée.</h1>
+        <p class="efca-lead">Location &amp; initiation eFoil à Mandelieu. Sensation de vol silencieux, accessible dès la première session — encadré par un moniteur.</p>
+        <div class="efca-hero__actions">
+          <a class="efca-btn efca-btn--primary efca-btn--lg" href="reservation.html" data-efca-cta="hero">Réserver ma session</a>
+          <a class="efca-btn efca-btn--ghost" href="#experience">Découvrir l'expérience</a>
+        </div>
+        <p class="efca-rating-bar">
+          <span class="efca-stars" aria-hidden="true">★★★★★</span>
+          <strong>5,0</strong> · 232 avis Google
+        </p>
+      </div>
+    </section>
+
+    <!-- Vague : du héro sombre vers la section Expérience -->
+    <div class="efca-wavesep" aria-hidden="true" style="background:var(--efca-color-ink)">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C240,75 480,75 720,45 C960,15 1200,15 1440,45 L1440,80 L0,80 Z" fill="#F9F9F9"/></svg>
+    </div>
+
+    <!-- Co-branding Lift France (Vente — Location — Maintenance) -->
+    <section class="efca-cobrand" aria-label="Partenariat Lift France">
+      <div class="efca-cobrand__inner">
+        <span class="efca-cobrand__lead">Distributeur officiel <b>Lift France</b></span>
+        <span class="efca-cobrand__svc"><span>Vente</span> — <span>Location</span> — <span>Maintenance</span></span>
+      </div>
+    </section>
+
+    <!-- ===================== 1bis. EN BREF (paragraphe-réponse citable IA/GEO, repliable) ===================== -->
+    <section class="efca-section" id="en-bref" aria-label="En bref" style="padding-block:var(--efca-space-md) 0">
+      <div class="efca-container" style="max-width:52rem">
+        <details class="efca-faq__item efca-reveal">
+          <summary>En bref — la location d'eFoil à Mandelieu, en une réponse</summary>
+          <div>
+            <strong>eFoil Côte d'Azur</strong> propose la <strong>location et l'initiation au foil électrique</strong> (matériel <strong>Lift</strong>) à <strong>Mandelieu-la-Napoule</strong>, au départ de la <strong>Plage des Dauphins</strong>, face à la baie de Cannes. La <strong>session découverte</strong> dure environ <strong>1&nbsp;heure</strong> (briefing et matériel inclus) et démarre à <strong>150&nbsp;€</strong>. L'eFoil est <strong>100&nbsp;% électrique et silencieux</strong>, accessible aux débutants dès la première session, encadré par un moniteur dédié. Réservation au <a href="tel:+33635305067">06&nbsp;35&nbsp;30&nbsp;50&nbsp;67</a>.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===================== 2. POURQUOI NOUS (value-props) ===================== -->
+    <section class="efca-section" aria-label="Pourquoi eFoil Côte d'Azur" style="padding-top:var(--efca-space-md)">
+      <div class="efca-container">
+        <div class="efca-grid efca-grid--4">
+          <div class="efca-card efca-infobox efca-reveal">
+            <h3>Distributeur officiel Lift</h3>
+            <p>La référence mondiale de l'eFoil — vente, location et maintenance.</p>
+          </div>
+          <div class="efca-card efca-infobox efca-reveal">
+            <h3>Experts du watertoy électrique</h3>
+            <p>Une équipe spécialisée et des centaines de sessions encadrées.</p>
+          </div>
+          <div class="efca-card efca-infobox efca-reveal">
+            <h3>1ʳᵉ base de la Côte d'Azur</h3>
+            <p>Mandelieu, Plage des Dauphins, face à la baie de Cannes.</p>
+          </div>
+          <div class="efca-card efca-infobox efca-reveal">
+            <h3>Le meilleur de l'eFoil</h3>
+            <p>Matériel premium entretenu, pour débuter comme pour progresser.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloc chiffres (impact) -->
+    <section class="efca-section efca-figures" aria-label="Chiffres clés">
+      <div class="efca-container">
+        <div class="efca-figures__grid">
+          <div class="efca-reveal"><div class="efca-figures__num">5,0<span style="font-size:.5em">★</span></div><div class="efca-figures__label">note Google</div></div>
+          <div class="efca-reveal"><div class="efca-figures__num">232</div><div class="efca-figures__label">avis clients</div></div>
+          <div class="efca-reveal"><div class="efca-figures__num">1ʳᵉ</div><div class="efca-figures__label">base de la Côte d'Azur</div></div>
+          <div class="efca-reveal"><div class="efca-figures__num">100%</div><div class="efca-figures__label">électrique &amp; silencieux</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. L'EXPÉRIENCE EFOIL ===================== -->
+    <section class="efca-section" id="experience" aria-labelledby="exp-title">
+      <div class="efca-container">
+        <div class="efca-section__head efca-section__head--center efca-reveal">
+          <p class="efca-label">L'expérience</p>
+          <h2 id="exp-title">Voler dès la première session</h2>
+          <p class="efca-lead" style="color:var(--efca-color-text-muted)">Pas besoin d'être sportif : l'eFoil électrique se pilote en douceur, toujours encadré et en sécurité.</p>
+        </div>
+
+        <div class="efca-grid efca-grid--3">
+          <article class="efca-card efca-feature efca-reveal">
+            <div class="efca-feature__media">
+              <img src="assets/img/cdz-01.webp" width="1400" height="788" alt="Débutant debout sur l'eFoil dès la première session" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-feature__body">
+              <h3>Accessible &amp; débutant</h3>
+              <p>Aucun prérequis : la majorité de nos riders se tiennent debout en quelques minutes. Progression à votre rythme.</p>
+            </div>
+          </article>
+          <article class="efca-card efca-feature efca-reveal">
+            <div class="efca-feature__media">
+              <img src="assets/img/cdz-09.webp" width="1120" height="1400" alt="Moniteur eFoil accompagnant un rider sur l'eau" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-feature__body">
+              <h3>Encadré</h3>
+              <p>Un moniteur dédié vous brief et vous accompagne sur l'eau, du début à la fin de la session.</p>
+            </div>
+          </article>
+          <article class="efca-card efca-feature efca-reveal">
+            <div class="efca-feature__media">
+              <img src="assets/img/cdz-03.webp" width="1400" height="933" alt="Équipement et session eFoil sécurisée dans la baie de Cannes" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-feature__body">
+              <h3>Sécurisé</h3>
+              <p>Gilet, briefing complet et matériel professionnel entretenu. Sérénité totale, encadrement permanent.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. MUR D'AVIS ===================== -->
+    <section class="efca-section efca-section--cream" id="avis" aria-labelledby="avis-title">
+      <div class="efca-container">
+                <div class="efca-section__head efca-section__head--center efca-reveal">
+          <p class="efca-label">Avis clients</p>
+          <h2 id="avis-title">Ils ont adore leur session</h2>
+        </div>
+        <div class="efca-gwidget efca-reveal">
+          <div class="efca-gwidget__summary">
+            <p class="efca-gwidget__excellent">Excellent</p>
+            <span class="efca-gwidget__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <p class="efca-gwidget__based"><strong>5,0 / 5</strong><br>Base sur <a href="https://maps.app.goo.gl/SmZHJVCmXBzgBV7b9" target="_blank" rel="noopener"><strong>232 avis</strong></a></p>
+            <span class="efca-gwidget__brand"><svg style="width:20px;height:20px" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34C2.85 17.09 2 20.45 2 24s.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg> Avis Google</span>
+          </div>
+          <div class="efca-reviews">
+            <div class="efca-reviews__track" id="efca-reviews-track" tabindex="0" aria-label="Avis clients">
+            <article class="efca-review">
+              <div class="efca-review__head">
+                <span class="efca-review__avatar" style="background:#E8743B">M</span>
+                <div class="efca-review__id"><span class="efca-review__author">Marie M</span><span class="efca-review__meta">Avis Google &middot; juin 2026</span></div>
+                <svg class="efca-review__g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34C2.85 17.09 2 20.45 2 24s.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg>
+              </div>
+              <p class="efca-review__stars" aria-label="5 sur 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+              <p class="efca-review__text">&laquo;&nbsp;Une belle initiation realisee ce matin ! Les conditions etaient parfaites, les instructeurs tres sympathiques et de tres bons conseils. Nous avons reussi a monter haut des la premiere session, les sensations etaient incroyables.&nbsp;&raquo;</p>
+            </article>
+            <article class="efca-review">
+              <div class="efca-review__head">
+                <span class="efca-review__avatar" style="background:#1A73E8">M</span>
+                <div class="efca-review__id"><span class="efca-review__author">Marine Siva</span><span class="efca-review__meta">Avis Google &middot; septembre 2025</span></div>
+                <svg class="efca-review__g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34C2.85 17.09 2 20.45 2 24s.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg>
+              </div>
+              <p class="efca-review__stars" aria-label="5 sur 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+              <p class="efca-review__text">&laquo;&nbsp;Une experience magique au-dessus de l'eau ! Ana est une prof passionnee, bienveillante et super pedagogue. Materiel au top, cadre de reve et sensations uniques. Je recommande a 200 % - c'est LE spot a ne pas manquer sur la Cote d'Azur !&nbsp;&raquo;</p>
+            </article>
+            <article class="efca-review">
+              <div class="efca-review__head">
+                <span class="efca-review__avatar" style="background:#34A853">D</span>
+                <div class="efca-review__id"><span class="efca-review__author">Deshors Alexandre</span><span class="efca-review__meta">Avis Google &middot; juillet 2025</span></div>
+                <svg class="efca-review__g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34C2.85 17.09 2 20.45 2 24s.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg>
+              </div>
+              <p class="efca-review__stars" aria-label="5 sur 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+              <p class="efca-review__text">&laquo;&nbsp;Une tres belle experience, Anna et son equipe sont top pour faire decouvrir ce sport. Amabilite, patience et sourire - et en plus, photos et videos des sessions sans supplement. Mon fils a pu se tenir debout rapidement et voler des la 1re heure.&nbsp;&raquo;</p>
+            </article>
+            <article class="efca-review">
+              <div class="efca-review__head">
+                <span class="efca-review__avatar" style="background:#A142F4">K</span>
+                <div class="efca-review__id"><span class="efca-review__author">Katerina Bosova</span><span class="efca-review__meta">Avis Google &middot; septembre 2025</span></div>
+                <svg class="efca-review__g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34C2.85 17.09 2 20.45 2 24s.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg>
+              </div>
+              <p class="efca-review__stars" aria-label="5 sur 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+              <p class="efca-review__text">&laquo;&nbsp;C'etait juste genial ! Cette sensation de vol comme dans mes reves ! Je conseille de l'essayer a tout le monde. C'etait assez facile pour demarrer, meme si c'etait ma premiere fois.&nbsp;&raquo;</p>
+            </article>
+            <article class="efca-review">
+              <div class="efca-review__head">
+                <span class="efca-review__avatar" style="background:#EA4335">E</span>
+                <div class="efca-review__id"><span class="efca-review__author">Elisa Soreda</span><span class="efca-review__meta">Avis Google &middot; septembre 2025</span></div>
+                <svg class="efca-review__g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34C2.85 17.09 2 20.45 2 24s.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg>
+              </div>
+              <p class="efca-review__stars" aria-label="5 sur 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+              <p class="efca-review__text">&laquo;&nbsp;Super experience ! Le cadre, le materiel et l'ambiance etaient parfaits. Merci beaucoup a Anna pour son accompagnement, sa gentillesse et ses conseils. Je recommande sans hesiter !&nbsp;&raquo;</p>
+            </article>
+            <article class="efca-review">
+              <div class="efca-review__head">
+                <span class="efca-review__avatar" style="background:#F4631F">C</span>
+                <div class="efca-review__id"><span class="efca-review__author">Cyrille Bataller</span><span class="efca-review__meta">Avis Google &middot; 2024</span></div>
+                <svg class="efca-review__g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34C2.85 17.09 2 20.45 2 24s.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg>
+              </div>
+              <p class="efca-review__stars" aria-label="5 sur 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+              <p class="efca-review__text">&laquo;&nbsp;Super session a 4 avec mes enfants et mon neveu, ils se sont regales et ont tous reussi a voler avant la fin de la session d'1 h. Accueil tres sympathique et pro, photos et videos prises depuis le bateau. Je recommande !&nbsp;&raquo;</p>
+            </article>
+            <article class="efca-review">
+              <div class="efca-review__head">
+                <span class="efca-review__avatar" style="background:#00A7C7">G</span>
+                <div class="efca-review__id"><span class="efca-review__author">Georges Toussaint</span><span class="efca-review__meta">Avis Google &middot; septembre 2025</span></div>
+                <svg class="efca-review__g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34C2.85 17.09 2 20.45 2 24s.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg>
+              </div>
+              <p class="efca-review__stars" aria-label="5 sur 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+              <p class="efca-review__text">&laquo;&nbsp;Accueil sympathique, materiel performant, plan d'eau facile, et surtout deux personnes engagees et professionnelles. Un tres bon moment de glisse - je compte revenir. Merci Stan et Anna !&nbsp;&raquo;</p>
+            </article>
+            <article class="efca-review">
+              <div class="efca-review__head">
+                <span class="efca-review__avatar" style="background:#5F6368">J</span>
+                <div class="efca-review__id"><span class="efca-review__author">Julie Valette</span><span class="efca-review__meta">Avis Google &middot; mai 2026</span></div>
+                <svg class="efca-review__g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.12 24.5c0-1.56-.14-3.06-.4-4.5H24v8.51h11.84c-.51 2.75-2.06 5.08-4.39 6.64v5.52h7.11c4.16-3.83 6.56-9.47 6.56-16.17z"/><path fill="#34A853" d="M24 46c5.94 0 10.92-1.97 14.56-5.33l-7.11-5.52c-1.97 1.32-4.49 2.1-7.45 2.1-5.73 0-10.58-3.87-12.31-9.07H4.34v5.7C7.96 41.07 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.69 28.18C11.25 26.86 11 25.45 11 24s.25-2.86.69-4.18v-5.7H4.34C2.85 17.09 2 20.45 2 24s.85 6.91 2.34 9.88l7.35-5.7z"/><path fill="#EA4335" d="M24 10.75c3.23 0 6.13 1.11 8.41 3.29l6.31-6.31C34.91 4.18 29.93 2 24 2 15.4 2 7.96 6.93 4.34 14.12l7.35 5.7c1.73-5.2 6.58-9.07 12.31-9.07z"/></svg>
+              </div>
+              <p class="efca-review__stars" aria-label="5 sur 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+              <p class="efca-review__text">&laquo;&nbsp;Super experience, le materiel est de qualite et l'equipe est tres sympa ! Foncez :)&nbsp;&raquo;</p>
+            </article>
+            </div>
+            <div class="efca-reviews__controls">
+              <button class="efca-reviews__btn" type="button" data-efca-reviews="prev" aria-label="Avis precedent">&lsaquo;</button>
+              <button class="efca-reviews__btn" type="button" data-efca-reviews="next" aria-label="Avis suivant">&rsaquo;</button>
+            </div>
+          </div>
+        </div>
+
+
+        <p style="text-align:center;margin-top:1.5rem">
+          <a class="efca-btn efca-btn--secondary" href="https://maps.app.goo.gl/SmZHJVCmXBzgBV7b9" target="_blank" rel="noopener">Voir les 232 avis sur Google</a>
+        </p>
+
+        <!-- [OPTION À VALIDER] bandeau réseau — NE PAS AFFICHER tant que X / Y non fournis.
+             Retirer hidden + remplacer {{X}} / {{Y}} une fois validé. -->
+        <aside class="efca-network-banner" hidden>
+          eFoil France — {{X}} bases · {{Y}} avis cumulés
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== 4. COMMENT ÇA SE PASSE (étapes) ===================== -->
+    <section class="efca-section efca-section--cream" id="deroule" aria-labelledby="deroule-title">
+      <div class="efca-container">
+        <div class="efca-section__head efca-section__head--center efca-reveal">
+          <p class="efca-label">Comment ça se passe</p>
+          <h2 id="deroule-title">Votre session, étape par étape</h2>
+        </div>
+        <div class="efca-process">
+          <div class="efca-process__item efca-reveal">
+            <div class="efca-process__img">
+              <img src="assets/img/step-4.webp" width="1000" height="562" alt="Briefing au sol avec le moniteur avant la session eFoil" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-process__body">
+              <h3>Briefing au sol</h3>
+              <p>Accueil, consignes de sécurité et prise en main du matériel Lift.</p>
+            </div>
+          </div>
+          <div class="efca-process__item efca-reveal">
+            <div class="efca-process__img">
+              <img src="assets/img/step-3.webp" width="1000" height="1777" alt="Choix et réglage du foil Lift adapté au rider" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-process__body">
+              <h3>Choix du foil</h3>
+              <p>On adapte la planche et l'aile à votre gabarit et votre niveau.</p>
+            </div>
+          </div>
+          <div class="efca-process__item efca-reveal">
+            <div class="efca-process__img">
+              <img src="assets/img/step-2.webp" width="1000" height="1499" alt="Première session eFoil encadrée dans la baie de Cannes" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-process__body">
+              <h3>Première session</h3>
+              <p>Debout sur l'eau dès les premières minutes, accompagné par le moniteur.</p>
+            </div>
+          </div>
+          <div class="efca-process__item efca-reveal">
+            <div class="efca-process__img">
+              <img src="assets/img/step-1.webp" width="1000" height="1250" alt="Progression en autonomie sur l'eFoil au-dessus de l'eau" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-process__body">
+              <h3>Progression</h3>
+              <p>Vous gagnez en autonomie et en sensations, à votre rythme.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. OFFRE & TARIFS ===================== -->
+    <section class="efca-section efca-section--cream" id="tarifs" aria-labelledby="tarifs-title">
+      <div class="efca-container">
+        <div class="efca-section__head efca-section__head--center efca-reveal">
+          <p class="efca-label">Offre &amp; tarifs</p>
+          <h2 id="tarifs-title">Choisissez votre session</h2>
+          <p class="efca-lead" style="color:var(--efca-color-text-muted)">Matériel, combinaison, moniteur et assurance inclus.</p>
+        </div>
+
+        <div class="efca-pricing">
+          <div class="efca-price-card efca-reveal">
+            <div class="efca-price-card__head">
+              <p class="efca-label" style="color:var(--efca-color-ink)">Découverte</p>
+              <p class="efca-price-card__price">150 €<br><small>la session · 1 h</small></p>
+            </div>
+            <div class="efca-price-card__body">
+              <ul class="efca-price-card__list">
+                <li>Briefing + initiation encadrée</li>
+                <li>Matériel Lift &amp; combinaison fournis</li>
+                <li>Moniteur dédié &amp; assurance</li>
+              </ul>
+              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html" data-efca-cta="tarifs-decouverte">Réserver</a>
+            </div>
+          </div>
+
+          <div class="efca-price-card efca-price-card--feature efca-reveal">
+            <div class="efca-price-card__head">
+              <p class="efca-label" style="color:var(--efca-color-ink)">Pack 3 sessions</p>
+              <p class="efca-price-card__price">360 €<br><small>soit 120 € / session</small></p>
+            </div>
+            <div class="efca-price-card__body">
+              <ul class="efca-price-card__list">
+                <li>3 sessions pour progresser</li>
+                <li>Suivi personnalisé du moniteur</li>
+                <li>Idéal pour gagner en autonomie</li>
+              </ul>
+              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html" data-efca-cta="tarifs-pack3">Réserver</a>
+            </div>
+          </div>
+
+          <div class="efca-price-card efca-reveal">
+            <div class="efca-price-card__head">
+              <p class="efca-label" style="color:var(--efca-color-ink)">Pack 5 sessions</p>
+              <p class="efca-price-card__price">500 €<br><small>soit 100 € / session</small></p>
+            </div>
+            <div class="efca-price-card__body">
+              <ul class="efca-price-card__list">
+                <li>5 sessions, progression maximale</li>
+                <li>Suivi sur la durée</li>
+                <li>Le meilleur tarif à la séance</li>
+              </ul>
+              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html" data-efca-cta="tarifs-pack5">Réserver</a>
+            </div>
+          </div>
+
+          <div class="efca-price-card efca-reveal">
+            <div class="efca-price-card__head">
+              <p class="efca-label" style="color:var(--efca-color-ink)">Moins de 15 ans</p>
+              <p class="efca-price-card__price">120 €<br><small>la session · 1 h</small></p>
+            </div>
+            <div class="efca-price-card__body">
+              <ul class="efca-price-card__list">
+                <li>Tarif jeune (-15 ans)</li>
+                <li>Encadrement adapté</li>
+                <li>Matériel &amp; assurance inclus</li>
+              </ul>
+              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html" data-efca-cta="tarifs-jeune">Réserver</a>
+            </div>
+          </div>
+
+          <div class="efca-price-card efca-reveal">
+            <div class="efca-price-card__head">
+              <p class="efca-label" style="color:var(--efca-color-ink)">Offrir</p>
+              <p class="efca-price-card__price">Bon cadeau</p>
+            </div>
+            <div class="efca-price-card__body">
+              <div class="efca-field">
+                <label for="f-gift">Pack à offrir</label>
+                <select class="efca-select" id="f-gift" name="gift">
+                  <option>Découverte — 150 €</option>
+                  <option>Pack 3 sessions — 360 €</option>
+                  <option>Pack 5 sessions — 500 €</option>
+                  <option>Moins de 15 ans — 120 €</option>
+                </select>
+              </div>
+              <a class="efca-btn efca-btn--secondary efca-btn--block" href="reservation.html" data-efca-cta="tarifs-offrir" style="margin-top:.75rem">Offrir ce pack</a>
+            </div>
+          </div>
+        </div>
+
+        <p style="text-align:center;margin-top:1.5rem" class="efca-rating-bar">
+          <span class="efca-stars" aria-hidden="true">★★★★★</span> <strong>5,0</strong> · 232 avis Google
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== 5. ENCADREMENT & CONFIANCE ===================== -->
+    <section class="efca-section efca-section--cream" id="encadrement" aria-labelledby="enc-title">
+      <div class="efca-container">
+        <div class="efca-media-text">
+          <div class="efca-media-text__img efca-reveal">
+            <!-- Photo réelle efoilcotedazur.fr (matériel/action Lift) -->
+            <img src="assets/img/cdz-10.webp" width="1120" height="1400"
+                 alt="Action eFoil avec matériel Lift, eFoil Côte d'Azur" loading="lazy" decoding="async">
+          </div>
+          <div class="efca-reveal">
+            <p class="efca-label">Encadrement &amp; confiance</p>
+            <h2 id="enc-title">Des moniteurs passionnés, du matériel Lift</h2>
+            <div class="efca-grid efca-grid--1" style="gap:1rem;margin-top:1rem">
+              <div class="efca-infobox">
+                <h3>Moniteurs expérimentés</h3>
+                <p>Une équipe formée qui adapte la session à votre niveau et vous met en confiance.</p>
+              </div>
+              <div class="efca-infobox">
+                <h3>Sécurité d'abord</h3>
+                <p>Briefing, équipement de protection et protocole clair avant chaque mise à l'eau.</p>
+              </div>
+              <div class="efca-infobox">
+                <h3>Matériel Lift</h3>
+                <p>Des eFoils Lift, référence du marché — gage de fiabilité et de sensations.</p>
+              </div>
+            </div>
+            <blockquote class="efca-quote">
+              « J'ai pris un stage de trois sessions pour apprendre l'eFoil. J'ai adoré l'expérience, et je tiens à saluer la qualité de l'équipe et de l'infrastructure. »
+              <cite>— Patrick Simon · Avis Google (août 2024)</cite>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. ESPRIT CÔTE D'AZUR (lifestyle, média) ===================== -->
+    <section class="efca-section efca-section--mint" aria-label="L'esprit Côte d'Azur">
+      <div class="efca-container">
+        <div class="efca-media-text efca-media-text--reverse">
+          <div class="efca-media-text__img efca-reveal">
+            <!-- MÉDIA À COMPLÉTER : remplacer par une photo/vidéo lifestyle (beach-club, ambiance) -->
+            <img src="assets/img/cdz-02.webp" width="1400" height="933" alt="Ambiance beach-club face à la baie de Cannes" loading="lazy" decoding="async">
+          </div>
+          <div class="efca-reveal">
+            <p class="efca-label">L'esprit Côte d'Azur</p>
+            <h2>Bien plus qu'une session</h2>
+            <p>Soleil, eau turquoise et glisse silencieuse : une parenthèse premium face à la baie de Cannes, entre amis ou en famille. On vous accueille, on s'occupe de tout.</p>
+            <p style="margin-top:1rem"><a class="efca-btn efca-btn--secondary" href="#galerie">Voir les photos</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REEL STRIP (nos sessions en vidéo) ===================== -->
+    <section class="efca-section" aria-labelledby="reel-strip-title">
+      <div class="efca-container">
+        <div class="efca-section__head efca-section__head--center efca-reveal">
+          <p class="efca-label">Nos sessions en vidéo</p>
+          <h2 id="reel-strip-title">Suivez-nous en action</h2>
+          <p class="efca-lead" style="color:var(--efca-color-text-muted)">Chaque jour, de nouvelles sessions sur la Côte d'Azur.</p>
+        </div>
+        <div class="efca-reel-strip-wrap">
+          <figure class="efca-reel-card">
+            <video src="assets/video/reel-oneword.mov" poster="assets/img/reel-oneword-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption>eFoil en un mot</figcaption>
+          </figure>
+          <figure class="efca-reel-card">
+            <video src="assets/video/reel-saintropez.mov" poster="assets/img/reel-saintropez-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption>Saint-Tropez</figcaption>
+          </figure>
+          <figure class="efca-reel-card">
+            <video src="assets/video/reel-community.mov" poster="assets/img/reel-community-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption>La communauté eFoil</figcaption>
+          </figure>
+          <figure class="efca-reel-card">
+            <video src="assets/video/reel-station.mov" poster="assets/img/reel-station-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption>Session matinale</figcaption>
+          </figure>
+          <figure class="efca-reel-card">
+            <video src="assets/video/reel-islote.mov" poster="assets/img/reel-islote-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption>Session côtière</figcaption>
+          </figure>
+          <figure class="efca-reel-card">
+            <video src="assets/video/reel-muntanya.mov" poster="assets/img/reel-muntanya-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption>En mer ouverte</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. GAMME LIFT (vente) ===================== -->
+    <section class="efca-section" id="gamme" aria-labelledby="gamme-title">
+      <div class="efca-container">
+        <div class="efca-section__head efca-section__head--center efca-reveal">
+          <p class="efca-label">À la vente · Distributeur Lift</p>
+          <h2 id="gamme-title">La gamme Lift</h2>
+          <p class="efca-lead" style="color:var(--efca-color-text-muted)">Vente, location et maintenance de foils électriques Lift — la référence du marché.</p>
+        </div>
+        <div class="efca-grid efca-grid--4">
+          <a class="efca-card efca-feature efca-reveal" href="https://liftfoils.fr/efoil-lift5" target="_blank" rel="noopener" data-efca-cta="gamme-lift5">
+            <div class="efca-feature__media">
+              <img src="assets/img/cdz-07.webp" width="1400" height="933" alt="eFoil Lift5" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-feature__body">
+              <h3>eFoil Lift5</h3>
+              <p>Le dernier eFoil Lift : performance, autonomie et finition au sommet.</p>
+              <p class="efca-feature__price">Découvrir →</p>
+            </div>
+          </a>
+          <a class="efca-card efca-feature efca-reveal" href="https://liftfoils.fr/efoil-liftx" target="_blank" rel="noopener" data-efca-cta="gamme-liftx">
+            <div class="efca-feature__media">
+              <img src="assets/img/cdz-08.webp" width="1400" height="933" alt="eFoil LiftX" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-feature__body">
+              <h3>eFoil LiftX</h3>
+              <p>La référence accessible, idéale pour débuter et progresser.</p>
+              <p class="efca-feature__price">Découvrir →</p>
+            </div>
+          </a>
+          <a class="efca-card efca-feature efca-reveal" href="https://liftfoils.fr/boutique/" target="_blank" rel="noopener" data-efca-cta="gamme-surfkitewing">
+            <div class="efca-feature__media">
+              <img src="assets/img/cdz-12.webp" width="1400" height="933" alt="Surf foil, wing foil et kite foil Lift" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-feature__body">
+              <h3>Surf · Wing · Kitefoil · Wingfoil</h3>
+              <p>Les foils Lift pour la vague, le wing et le kite.</p>
+              <p class="efca-feature__price">Découvrir →</p>
+            </div>
+          </a>
+          <a class="efca-card efca-feature efca-reveal" href="https://liftfoils.fr/" target="_blank" rel="noopener" data-efca-cta="gamme-boutique">
+            <div class="efca-feature__media">
+              <img src="assets/img/cdz-11.webp" width="1120" height="1400" alt="Mâts, ailes et pièces Lift" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-feature__body">
+              <h3>Mâts, ailes &amp; pièces</h3>
+              <p>Accessoires et maintenance — toute la boutique Lift.</p>
+              <p class="efca-feature__price">Voir la boutique →</p>
+            </div>
+          </a>
+        </div>
+        <p style="text-align:center;margin-top:var(--efca-space-lg)">
+          <a class="efca-btn efca-btn--secondary" href="reservation.html" data-efca-cta="gamme">Nous consulter</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== 9. GALERIE — Notre terrain de jeux ===================== -->
+    <section class="efca-section" id="galerie" aria-labelledby="gal-title">
+      <div class="efca-container">
+        <div class="efca-section__head efca-section__head--center efca-reveal">
+          <p class="efca-label">En images</p>
+          <h2 id="gal-title">Notre terrain de jeux</h2>
+          <p class="efca-lead" style="color:var(--efca-color-text-muted)">La baie de Cannes et Mandelieu, rien que pour vos sessions.</p>
+        </div>
+        <div class="efca-imgwall efca-reveal">
+          <img src="assets/img/cdz-01.webp" width="1400" height="788" alt="Session eFoil dans la baie de Cannes" loading="lazy" decoding="async">
+          <img src="assets/img/cdz-04.webp" width="1400" height="933" alt="Baie de Cannes vue depuis l'eau" loading="lazy" decoding="async">
+          <img src="assets/img/cdz-06.webp" width="1120" height="1400" alt="Rider eFoil au-dessus de l'eau" loading="lazy" decoding="async">
+          <img src="assets/img/cdz-08.webp" width="1400" height="933" alt="eFoil Lift en action au large de Mandelieu" loading="lazy" decoding="async">
+          <img src="assets/img/cdz-09.webp" width="1120" height="1400" alt="Moniteur et matériel Lift" loading="lazy" decoding="async">
+          <img src="assets/img/cdz-03.webp" width="1400" height="933" alt="Équipement et session eFoil sécurisée dans la baie de Cannes" loading="lazy" decoding="async">
+          <img src="assets/img/cdz-05.webp" width="1400" height="787" alt="Rider eFoil au large de Mandelieu" loading="lazy" decoding="async">
+          <img src="assets/img/cdz-02.webp" width="1400" height="933" alt="Ambiance Côte d'Azur face à la baie de Cannes" loading="lazy" decoding="async">
+          <img src="assets/img/cdz-10.webp" width="1120" height="1400" alt="Action eFoil avec matériel Lift" loading="lazy" decoding="async">
+          <img src="assets/img/step-3.webp" width="1000" height="1777" alt="Session eFoil encadrée dans la baie de Cannes" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 10. REELS VIDÉO ===================== -->
+    <section class="efca-section efca-section--dark" id="reels" aria-labelledby="reels-title">
+      <div class="efca-container">
+        <div class="efca-section__head efca-section__head--center efca-reveal">
+          <p class="efca-label" style="color:var(--efca-color-mint-100)">En vidéo</p>
+          <h2 id="reels-title" style="color:var(--efca-color-on-dark)">Vivez la session</h2>
+          <p class="efca-lead" style="color:var(--efca-color-mint-100);opacity:.8">Trois moments, une seule sensation.</p>
+        </div>
+        <div class="efca-reels">
+          <figure class="efca-reel efca-reveal">
+            <video src="assets/video/reel-superyachts.mov" poster="assets/img/reel-superyachts-poster.webp"
+                   autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption>Superyachts &amp; eFoil</figcaption>
+          </figure>
+          <figure class="efca-reel efca-reveal">
+            <video src="assets/video/reel-session.mov" poster="assets/img/reel-session-poster.webp"
+                   autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption>Session au large</figcaption>
+          </figure>
+          <figure class="efca-reel efca-reveal">
+            <video src="assets/video/reel-cote.mov" poster="assets/img/reel-cote-poster.webp"
+                   autoplay muted loop playsinline preload="metadata"></video>
+            <figcaption>La côte sauvage</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 11. COVER CTA — Prêt à voler ? ===================== -->
+    <section class="efca-cover" aria-label="Prêt à voler ?">
+      <div class="efca-cover__media">
+        <img src="assets/img/cdz-08.webp" width="1400" height="933" alt="Baie de Cannes vue depuis l'eau" loading="lazy" decoding="async">
+      </div>
+      <div class="efca-container">
+        <h2>Prêt à voler ?</h2>
+        <p class="efca-lead">Réservez votre première session eFoil à Mandelieu et survolez la Méditerranée.</p>
+        <a class="efca-btn efca-btn--primary efca-btn--lg" href="reservation.html" data-efca-cta="cover">Réserver ma session</a>
+      </div>
+    </section>
+
+    <!-- ===================== 11. FAQ ===================== -->
+    <section class="efca-section" id="faq" aria-labelledby="faq-title">
+      <div class="efca-container" style="max-width:48rem">
+        <div class="efca-section__head efca-section__head--center efca-reveal">
+          <p class="efca-label">FAQ</p>
+          <h2 id="faq-title">Questions fréquentes</h2>
+        </div>
+
+        <details class="efca-faq__item efca-reveal">
+          <summary>Faut-il un niveau ou de l'expérience ?</summary>
+          <div>Non. L'eFoil est accessible aux débutants : la plupart de nos riders se tiennent debout dès la première session, accompagnés par un moniteur dédié.</div>
+        </details>
+        <details class="efca-faq__item efca-reveal">
+          <summary>Y a-t-il un âge minimum ?</summary>
+          <div>Âge minimum à confirmer selon notre politique et l'assurance. Contactez-nous au <a href="tel:+33635305067">06 35 30 50 67</a>.</div>
+        </details>
+        <details class="efca-faq__item efca-reveal">
+          <summary>Que se passe-t-il en cas de mauvaise météo ?</summary>
+          <div>En cas de conditions défavorables, la session est reportée à une date ultérieure. <em>Modalités à confirmer.</em></div>
+        </details>
+        <details class="efca-faq__item efca-reveal">
+          <summary>Quelles sont les conditions d'annulation ?</summary>
+          <div><em>Conditions à confirmer</em> : indiquez ici le délai d'annulation et les modalités de remboursement ou de report.</div>
+        </details>
+        <details class="efca-faq__item efca-reveal">
+          <summary>Combien coûte une session d'eFoil à Mandelieu ?</summary>
+          <div>La session découverte d'environ 1 heure démarre à <strong>150 €</strong>. Le matériel Lift, la combinaison, le moniteur dédié et l'assurance sont inclus.</div>
+        </details>
+        <details class="efca-faq__item efca-reveal">
+          <summary>Que comprend la session ?</summary>
+          <div>La session inclut le briefing, le matériel Lift, la combinaison, un moniteur dédié et l'assurance.</div>
+        </details>
+        <details class="efca-faq__item efca-reveal">
+          <summary>Où se déroule l'activité ?</summary>
+          <div>Au départ de la <strong>Plage des Dauphins</strong>, Bd du Midi Louise Moreau, à Mandelieu-la-Napoule (06150), face à la baie de Cannes.</div>
+        </details>
+        <details class="efca-faq__item efca-reveal">
+          <summary>L'eFoil est-il bruyant ou polluant ?</summary>
+          <div>Non : l'eFoil Lift est <strong>100 % électrique et totalement silencieux</strong>, sans vague ni émission — un loisir nautique à très faible impact.</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Vague : de la FAQ vers le mur d'avis crème -->
+    <div class="efca-wavesep" aria-hidden="true" style="background:var(--efca-color-bg)">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C240,75 480,75 720,45 C960,15 1200,15 1440,45 L1440,80 L0,80 Z" fill="#FCF8F3"/></svg>
+    </div>
+
+    <!-- ===================== LIEU & ACCÈS ===================== -->
+    <section class="efca-section efca-section--cream" id="lieu" aria-labelledby="lieu-title">
+      <div class="efca-container">
+        <div class="efca-section__head efca-reveal">
+          <p class="efca-label">Lieu &amp; accès</p>
+          <h2 id="lieu-title">Plage des Dauphins, Mandelieu</h2>
+        </div>
+
+        <div class="efca-place">
+          <div class="efca-nap efca-reveal">
+            <!-- NAP AU PIXEL — identique fiche Google, footer et JSON-LD. Ne pas paraphraser. -->
+            <address>
+              <strong>Plage des Dauphins</strong>, Bd du Midi Louise Moreau<br>
+              06150 Mandelieu-la-Napoule<br>
+              <a class="efca-nap__phone" href="tel:+33635305067">06 35 30 50 67</a>
+            </address>
+            <p style="margin-top:1rem"><strong>Horaires :</strong> 8 h – 20 h</p>
+            <p><strong>Accès :</strong> stationnement à proximité <em>— à préciser</em></p>
+            <p><strong>Face à</strong> la baie de Cannes — spot abrité, idéal pour débuter.</p>
+          </div>
+
+          <!-- Fiche Google (reprise du profil Google Business) -->
+          <div class="efca-gcard efca-reveal">
+            <div class="efca-gcard__head">
+              <span class="efca-gcard__g" aria-hidden="true"><span>G</span></span>
+              <div>
+                <div class="efca-gcard__name">eFoil Côte d'Azur</div>
+                <div class="efca-gcard__cat">Location de matériel nautique · Sports nautiques</div>
+              </div>
+            </div>
+            <div class="efca-gcard__rating">
+              <span class="efca-gcard__score">5,0</span>
+              <span class="efca-stars" aria-hidden="true">★★★★★</span>
+              <small>232 avis Google</small>
+            </div>
+            <div class="efca-gcard__meta">
+              <span><span class="efca-gcard__open">Ouvert</span> · 8 h – 20 h</span>
+              <span>Plage des Dauphins, Bd du Midi Louise Moreau, 06150 Mandelieu-la-Napoule</span>
+              <span>06 35 30 50 67</span>
+            </div>
+            <div class="efca-gcard__photos">
+              <img src="assets/img/cdz-04.webp" width="1400" height="933" alt="Photo Google — session eFoil" loading="lazy" decoding="async">
+              <img src="assets/img/cdz-05.webp" width="1400" height="787" alt="Photo Google — rider eFoil" loading="lazy" decoding="async">
+              <img src="assets/img/cdz-06.webp" width="1120" height="1400" alt="Photo Google — baie de Cannes" loading="lazy" decoding="async">
+            </div>
+            <div class="efca-gcard__actions">
+              <a class="efca-btn efca-btn--primary" href="https://www.google.com/maps/dir/?api=1&destination=43.5349845,6.9532005" target="_blank" rel="noopener" data-efca-cta="itineraire">Itinéraire</a>
+              <a class="efca-btn efca-btn--secondary" href="https://maps.app.goo.gl/SmZHJVCmXBzgBV7b9" target="_blank" rel="noopener" data-efca-cta="fiche-google">Voir la fiche &amp; les avis</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="efca-place__map efca-reveal" style="margin-top:var(--efca-space-lg)">
+          <iframe
+            src="https://maps.google.com/maps?q=eFoil+C%C3%B4te+d%27Azur+Mandelieu-la-Napoule&t=m&z=15&output=embed"
+            width="600" height="375" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Carte — eFoil Côte d'Azur, Plage des Dauphins, Mandelieu-la-Napoule"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vague : du mur d'avis crème vers la section Réserver menthe -->
+    <div class="efca-wavesep" aria-hidden="true" style="background:var(--efca-color-cream)">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C240,75 480,75 720,45 C960,15 1200,15 1440,45 L1440,80 L0,80 Z" fill="#C7EFE2"/></svg>
+    </div>
+
+    <!-- ===================== 9. RÉSERVER ===================== -->
+    <section class="efca-section efca-section--mint" id="reserver" aria-labelledby="book-title">
+      <div class="efca-container efca-book">
+        <p class="efca-label">Réserver</p>
+        <h2 id="book-title">Réservez votre session eFoil</h2>
+        <p class="efca-lead" style="max-width:40rem;margin:1rem auto 1.5rem">Réservation en ligne sécurisée. En cas de mauvaise météo, la session est reportée.</p>
+        <!-- CTA Réserver -> page tunnel reservation.html -->
+        <a class="efca-btn efca-btn--primary efca-btn--lg" href="reservation.html" data-efca-cta="reserver-principal">Réserver ma session</a>
+
+        <p class="efca-book__future">
+          <span class="efca-badge-google"><span aria-hidden="true" style="font-weight:900;color:#4285F4">G</span> 5,0 ★ · 232 avis</span>
+        </p>
+
+        <!-- EFCA: futur module booking maison + notif mail/SMS — emplacement réservé, NE PAS coder le backend ici -->
+        <div id="efca-booking-module" data-efca-future="booking" hidden aria-hidden="true">
+          <!-- Le futur formulaire de réservation maison sera injecté ici. -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Vague : de la section Réserver menthe vers le footer sombre -->
+  <div class="efca-wavesep" aria-hidden="true" style="background:var(--efca-color-secondary)">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C240,75 480,75 720,45 C960,15 1200,15 1440,45 L1440,80 L0,80 Z" fill="#0F2830"/></svg>
+  </div>
+
+  <!-- ===================== 10. FOOTER ===================== -->
+  <footer class="efca-footer efca-section--dark" aria-label="Pied de page">
+    <div class="efca-container">
+      <div class="efca-footer__cols">
+        <div>
+          <a class="efca-logo" href="#main" aria-label="eFoil Côte d'Azur"><span class="efca-logo__e">e</span><span class="efca-logo__foil">FOIL</span><span class="efca-logo__sub">Côte d'Azur</span></a>
+          <!-- NAP AU PIXEL — identique section Lieu et JSON-LD -->
+          <address style="font-style:normal;margin-top:1rem;line-height:1.6">
+            Plage des Dauphins, Bd du Midi Louise Moreau<br>
+            06150 Mandelieu-la-Napoule<br>
+            <a href="tel:+33635305067">06 35 30 50 67</a>
+          </address>
+          <p style="margin-top:1rem">★★★★★ 5,0 · 232 avis Google</p>
+        </div>
+        <div>
+          <h3 style="font-size:1rem">Navigation</h3>
+          <ul style="list-style:none;padding:0;line-height:2">
+            <li><a href="#experience">L'expérience</a></li>
+            <li><a href="#tarifs">Tarifs</a></li>
+            <li><a href="#gamme">Gamme Lift</a></li>
+            <li><a href="#reserver">Réserver</a></li>
+            <li><a href="#galerie">Galerie</a></li>
+            <li><a href="#lieu">Lieu &amp; accès</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="font-size:1rem">Suivez-nous</h3>
+          <div class="efca-footer__social">
+            <a href="{{LIEN_INSTAGRAM}}" target="_blank" rel="noopener">Instagram</a>
+            <a href="{{LIEN_FACEBOOK}}" target="_blank" rel="noopener">Facebook</a>
+          </div>
+          <!-- À VALIDER : liens vers les autres bases du réseau eFoil -->
+          <p style="margin-top:1rem"><a href="{{LIEN_RESEAU}}" target="_blank" rel="noopener">Autres bases eFoil</a></p>
+        </div>
+      </div>
+      <div class="efca-footer__legal">
+        <span>© <span id="efca-year">2026</span> eFoil Côte d'Azur — Mandelieu-la-Napoule</span>
+        <span>
+          <a href="{{LIEN_MENTIONS}}">Mentions légales</a> ·
+          <a href="cgv.html">CGV</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== CTA STICKY MOBILE ===================== -->
+  <div class="efca-sticky-cta" role="region" aria-label="Réserver">
+    <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html" data-efca-cta="sticky">Réserver · 5,0 ★</a>
+  </div>
+
+  <!-- JS vanilla, différé (non bloquant) -->
+  <script src="assets/js/efca.js" defer></script>
+</body>
+</html>
