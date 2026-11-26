@@ -259,36 +259,43 @@
   if (els.formule) { els.formule.addEventListener("change", applyFormuleMode); }
   applyFormuleMode();
 
-  /* ----------- pré-sélection « Bon cadeau » depuis la page /bon-cadeau-efoil/ (?offrir=slug)
-     Les CTA de la page « Bon cadeau » pointent vers reservation…?offrir=<slug>. On bascule la
-     formule sur « Bon cadeau » (mode cadeau : bénéficiaire au lieu de date/créneau) et on
-     présélectionne la formule offerte. Best-effort : paramètre absent ou slug inconnu -> on ne
-     touche à rien (aucune régression pour une réservation classique). ----------- */
-  (function applyOffrirParam() {
-    var search;
-    try { search = (window.location && window.location.search) || ""; } catch (e) { return; }
-    if (search.indexOf("offrir") === -1 || !els.formule) { return; }
-    var slug = "";
-    try { slug = (new URLSearchParams(search).get("offrir") || "").trim().toLowerCase(); }
-    catch (e) { return; }
-    if (!slug) { return; }
+  /* ----------- présélection depuis l'URL (accueil, page /bon-cadeau-efoil/) :
+     ?offrir=<slug>  -> formule « Bon cadeau » + formule offerte
+     ?formule=<slug> -> formule de réservation
+     Slugs : decouverte | pack3 | pack5 | junior. Slug inconnu -> on ne change rien
+     (aucune option créée, aucune valeur libre venue de l'URL). Le « change » déclenché
+     rappelle applyFormuleMode (bloc cadeau, required date/créneau, libellé du bouton). ----------- */
+  (function applyUrlParams() {
+    var p;
+    try { p = new URLSearchParams(window.location.search); } catch (e) { return; }
     var MAP = {
       "decouverte": "Découverte — 1 h — 150 €",
-      "découverte": "Découverte — 1 h — 150 €",
       "pack3": "Pack 3 sessions — 360 €",
       "pack5": "Pack 5 sessions — 500 €",
-      "junior": "Moins de 15 ans — 120 €",
-      "-15ans": "Moins de 15 ans — 120 €",
-      "15ans": "Moins de 15 ans — 120 €"
+      "junior": "Moins de 15 ans — 120 €"
     };
-    els.formule.value = "Bon cadeau";       // bascule en mode « Bon cadeau »
-    applyFormuleMode();
-    var giftSel = $("#f-gift-formule");      // présélectionne la formule offerte
-    var val = MAP[slug];
-    if (giftSel && val && giftSel.options) {
-      for (var i = 0; i < giftSel.options.length; i++) {
-        if (giftSel.options[i].value === val) { giftSel.selectedIndex = i; break; }
+    function pick(sel, val) {
+      if (!sel || !val || !sel.options) { return false; }
+      for (var i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].value === val) { sel.selectedIndex = i; return true; }
       }
+      return false;
+    }
+    function fire(el) {
+      var ev;
+      try { ev = new Event("change", { bubbles: true }); }
+      catch (e) { ev = document.createEvent("Event"); ev.initEvent("change", true, true); }
+      el.dispatchEvent(ev);
+    }
+    var offrir = (p.get("offrir") || "").trim().toLowerCase();
+    var formule = (p.get("formule") || "").trim().toLowerCase();
+    if (offrir) {
+      if (pick(els.formule, "Bon cadeau")) {
+        pick($("#f-gift-formule"), MAP[offrir]);
+        fire(els.formule);
+      }
+    } else if (formule && pick(els.formule, MAP[formule])) {
+      fire(els.formule);
     }
   })();
 
