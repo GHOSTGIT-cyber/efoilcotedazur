@@ -195,7 +195,8 @@
       <a class="efca-logo" href="#main" aria-label="eFoil Côte d'Azur">
         <img src="assets/img/logo.webp" alt="eFoil Côte d'Azur" width="140" height="80" style="height:72px;width:auto;display:block">
       </a>
-      <nav class="efca-nav" aria-label="Gamme Lift">
+      <nav class="efca-nav" aria-label="Navigation">
+        <a href="bon-cadeau.html">Bon cadeau</a>
         <a href="https://liftfoils.fr/efoil-lift5" target="_blank" rel="noopener">Lift 5</a>
         <a href="https://liftfoils.fr/efoil-liftx" target="_blank" rel="noopener">Lift X</a>
         <a href="https://liftfoils.fr/boutique/" target="_blank" rel="noopener">Surf · Kite · Wing</a>
@@ -518,7 +519,7 @@
                 <li>Matériel Lift &amp; combinaison fournis</li>
                 <li>Moniteur dédié &amp; assurance</li>
               </ul>
-              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html" data-efca-cta="tarifs-decouverte">Réserver</a>
+              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html?formule=decouverte#efca-step-form" data-efca-cta="tarifs-decouverte">Réserver</a>
             </div>
           </div>
 
@@ -533,7 +534,7 @@
                 <li>Suivi personnalisé du moniteur</li>
                 <li>Idéal pour gagner en autonomie</li>
               </ul>
-              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html" data-efca-cta="tarifs-pack3">Réserver</a>
+              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html?formule=pack3#efca-step-form" data-efca-cta="tarifs-pack3">Réserver</a>
             </div>
           </div>
 
@@ -548,7 +549,7 @@
                 <li>Suivi sur la durée</li>
                 <li>Le meilleur tarif à la séance</li>
               </ul>
-              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html" data-efca-cta="tarifs-pack5">Réserver</a>
+              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html?formule=pack5#efca-step-form" data-efca-cta="tarifs-pack5">Réserver</a>
             </div>
           </div>
 
@@ -563,7 +564,7 @@
                 <li>Encadrement adapté</li>
                 <li>Matériel &amp; assurance inclus</li>
               </ul>
-              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html" data-efca-cta="tarifs-jeune">Réserver</a>
+              <a class="efca-btn efca-btn--primary efca-btn--block" href="reservation.html?formule=junior#efca-step-form" data-efca-cta="tarifs-jeune">Réserver</a>
             </div>
           </div>
 
@@ -573,16 +574,19 @@
               <p class="efca-price-card__price">Bon cadeau</p>
             </div>
             <div class="efca-price-card__body">
+              <form method="get" action="reservation.html#efca-step-form">
               <div class="efca-field">
                 <label for="f-gift">Pack à offrir</label>
-                <select class="efca-select" id="f-gift" name="gift">
-                  <option>Découverte — 150 €</option>
-                  <option>Pack 3 sessions — 360 €</option>
-                  <option>Pack 5 sessions — 500 €</option>
-                  <option>Moins de 15 ans — 120 €</option>
+                <select class="efca-select" id="f-gift" name="offrir">
+                  <option value="decouverte">Découverte — 150 €</option>
+                  <option value="pack3">Pack 3 sessions — 360 €</option>
+                  <option value="pack5">Pack 5 sessions — 500 €</option>
+                  <option value="junior">Moins de 15 ans — 120 €</option>
                 </select>
               </div>
-              <a class="efca-btn efca-btn--secondary efca-btn--block" href="reservation.html" data-efca-cta="tarifs-offrir" style="margin-top:.75rem">Offrir ce pack</a>
+              <button type="submit" class="efca-btn efca-btn--secondary efca-btn--block" data-efca-cta="tarifs-offrir" style="margin-top:.75rem">Offrir ce pack</button>
+              </form>
+              <p style="margin-top:.6rem;text-align:center;font-size:.9rem"><a href="bon-cadeau.html">Tout savoir sur le bon cadeau →</a></p>
             </div>
           </div>
         </div>
@@ -962,6 +966,7 @@
           <ul style="list-style:none;padding:0;line-height:2">
             <li><a href="#experience">L'expérience</a></li>
             <li><a href="#tarifs">Tarifs</a></li>
+            <li><a href="bon-cadeau.html">Bon cadeau</a></li>
             <li><a href="#gamme">Gamme Lift</a></li>
             <li><a href="#reserver">Réserver</a></li>
             <li><a href="#galerie">Galerie</a></li>
