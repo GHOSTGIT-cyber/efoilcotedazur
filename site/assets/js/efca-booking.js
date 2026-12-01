@@ -63,7 +63,7 @@
      dans l'occupation de "08:00" -> capacité mal calculée. */
   function normalizeSlot(s) {
     if (!s) { return ""; }
-    var m = String(s).trim().toLowerCase().replace(/h/, ":").match(/^(\d{1,2}):?(\d{0,2})$/);
+    var m = String(s).trim().toLowerCase().replace(/h/, ":").match(/^(\d{1,2}):?(\d{0,2})/);
     if (!m) { return String(s).trim().toLowerCase(); }
     var hh = ("0" + m[1]).slice(-2);
     var mm = (m[2] ? (m[2] + "0").slice(0, 2) : "00");
@@ -511,7 +511,7 @@
     // On attend le POST (au plus 4 s) pour limiter la course avec /pay, qui réessaie de
     // toute façon quelques secondes côté serveur. Les notifications ne retardent pas.
     if (d.formule === "Bon cadeau") {
-      sendEmail(d);
+      // Pas de mail FormSubmit avant paiement (30/11/2026) : le dashboard prévient l'équipe au paiement.
       var timeout = new Promise(function (resolve) { setTimeout(function () { resolve(true); }, 4000); });
       Promise.race([sendStore(d), timeout]).then(function (okStore) {
         if (!okStore) {
